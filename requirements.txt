@@ -1,0 +1,26 @@
+# Core scientific stack
+numpy==1.26.4
+pandas
+scipy
+matplotlib
+seaborn
+Pillow
+opencv-python
+PyYAML
+tqdm
+
+# Deep learning
+torch==2.11.0
+torchvision==0.26.0
+timm
+ultralytics
+
+# Luxonis / OAK deployment
+depthai==2.17.3.0
+depthai-sdk==1.15.1
+blobconverter==1.4.3
+
+# Utilities used by scripts
+psutil
+requests
+polars

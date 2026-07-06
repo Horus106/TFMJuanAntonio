@@ -1,0 +1,60 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ent_virt/
+ent_virt310/
+
+# Environment/local files
+.env
+.env.*
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Datasets and generated data
+datasets/
+dataset_limpio/fire/
+dataset_limpio/flood/
+dataset_limpio/collapse/
+dataset_limpio/discard/
+dataset_limpio/outputs/
+dataset_limpio/*.zip
+dataset_limpio/*.absolute_paths_backup.csv
+dataset_limpio/manifest_dataset_limpio.csv
+dataset_limpio/missing_files.csv
+dataset_limpio.zip
+IncidentsDataset/
+
+# Analysis outputs and reports generated from local data
+outputs/
+results/
+logs/
+dataset_analysis/reports/
+
+# Models, checkpoints and exported artifacts
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.blob
+*.xml
+*.bin
+*.engine
+
+# Media/exported videos
+*.mp4
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db

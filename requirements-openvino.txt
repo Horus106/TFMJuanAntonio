@@ -1,0 +1,2 @@
+openvino-dev>=2022.3
+blobconverter>=1.0.3
